@@ -1,0 +1,9 @@
+{"fecha":"sábado 28 de noviembre","fecha_corta":"Sábado 28 de noviembre","etiqueta":"NOTICIAS DEL PAÍS","intro_seg":1.9,"outro_seg":2.5,
+"escenas":[
+ {"tipo":"intro","voz":"Esto es La Hora Cumbre."},
+ {"tag":"NACIÓN","titular":"Malvinas: el Tribunal del Mar rechazó el freno a Sea Lion","datos":["18 votos contra 3","Sin perforación antes de marzo 2027","Argentina va al arbitraje"],"fuente":"Fuente: Noticias Argentinas / iProfesional",
+  "voz":"Malvinas. El Tribunal Internacional del Derecho del Mar, en Hamburgo, rechazó esta mañana el pedido argentino para frenar el proyecto petrolero Sea Lion. La votación fue dieciocho a tres. El tribunal entendió que el reclamo exige definir primero la soberanía de las islas, un tema que queda fuera de la Convención del Mar, y por eso no tenía competencia para dictar medidas provisionales. Igual dejó asentados compromisos del Reino Unido: no perforar antes del veintiuno de marzo de dos mil veintisiete ni empezar la extracción comercial antes de marzo de dos mil veintiocho. El proyecto lo operan Navitas Petroleum y Rockhopper. El Gobierno nacional anunció que avanzará con el tribunal arbitral, que abrió procesos de sanción contra cinco implicados, y pidió a Diputados tratar la Ley de Defensa de la Soberanía la semana que viene.",
+  "opinion":"Malvinas se defiende con derecho y sin pausa.",
+  "voz_op":"La mirada de La Hora Cumbre: el revés es en una etapa preliminar. Bien el Gobierno en no bajar los brazos y seguir por la vía del derecho internacional."},
+ {"tipo":"outro","voz":"Seguinos para más noticias de Punilla y el país."}
+]}
