@@ -1,0 +1,9 @@
+{"fecha":"sábado 28 de noviembre","fecha_corta":"Sábado 28 de noviembre","etiqueta":"NOTICIAS DE PUNILLA","intro_seg":0.3,"outro_seg":2.5,
+"escenas":[
+ {"tipo":"intro","gancho":"Suben las [tasas] en La Falda","voz":"En La Falda proponen subir un quince por ciento las tasas."},
+ {"tag":"PUNILLA","titular":"La Falda presentó su Presupuesto 2027 con suba de tasas","datos":["Propiedad y Comercio: +15%","Coparticipación: −45% este mes","El Concejo vota el lunes 30"],"fuente":"Fuente: La Estafeta Online","tema":"economia",
+  "voz":"La Falda ya tiene su proyecto de Presupuesto dos mil veintisiete. Después de la audiencia pública, el intendente Javier Dieminger advirtió que la coparticipación cayó un cuarenta y cinco por ciento este mes, y dijo que los municipios hacen esfuerzos para sostener los sueldos y los servicios. El proyecto prevé subas del quince por ciento en la Tasa a la Propiedad y en la tasa de Comercio, y una bonificación para los alojamientos turísticos que no tengan deuda. El Concejo Deliberante lo va a tratar en segunda lectura este lunes treinta de noviembre. Fuente: La Estafeta Online.",
+  "opinion":"Antes de subir tasas, que el municipio recorte su gasto.",
+  "voz_op":"La mirada de La Hora Cumbre: cuando cae la recaudación, la primera respuesta no debería ser cobrarle más al vecino. Antes de subir tasas, el municipio tiene que mostrar dónde ajusta su propio gasto. El esfuerzo no puede caer siempre sobre el mismo contribuyente."},
+ {"tipo":"outro","voz":"Seguinos para enterarte primero de lo que pasa en Punilla."}
+]}
