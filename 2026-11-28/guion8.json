@@ -1,0 +1,9 @@
+{"fecha":"sábado 28 de noviembre","fecha_corta":"Sábado 28 de noviembre","etiqueta":"NOTICIAS DEL PAÍS","intro_seg":1.9,"outro_seg":2.5,
+"escenas":[
+ {"tipo":"intro","voz":"Esto es La Hora Cumbre."},
+ {"tag":"NACIÓN","titular":"La oposición se juntó en la UBA pensando en 2027","datos":["Viernes 27/11 en la UBA","Organizó Martín Lousteau","Sin acuerdo formal todavía"],"fuente":"Fuente: Infobae",
+  "voz":"La oposición empezó a juntarse pensando en dos mil veintisiete. Este viernes, en la Facultad de Ciencias Económicas de la UBA, se hizo el encuentro Coordinar para ganar, organizado por el senador radical Martín Lousteau. Compartieron panel el diputado Guillermo Michel, cercano a Sergio Massa; Gabriel Katopodis, armador de Axel Kicillof; la senadora Juliana Di Tullio; Emilio Monzó y Maximiliano Ferraro, de la Coalición Cívica. Moderó Pablo Avelluto. Hubo coincidencias para empezar a trabajar un acuerdo político, económico y social, pero no se firmó nada y todavía no hay un frente con nombre. Lousteau criticó el ajuste del Gobierno. Di Tullio, en cambio, avisó que el antimileísmo no es un buen camino, y Ferraro dijo que no cree en los frentes anti. También estuvieron Guadalupe Tagliaferri, Kelly Olmos y Ricardo Alfonsín. Fuente: Infobae.",
+  "opinion":"Juntarse “contra” no es un plan de gobierno.",
+  "voz_op":"La mirada de La Hora Cumbre: muchos de los que hoy se juntan gobernaron con inflación y déficit, y ahora se reúnen sin un programa. Hasta algunos de ellos admiten que ser anti no alcanza. El país eligió un rumbo de orden y cambio."},
+ {"tipo":"outro","voz":"Seguinos para más noticias de Punilla y el país."}
+]}

@@ -1,0 +1,7 @@
+{"fecha":"sábado 28 de noviembre","fecha_corta":"Sábado 28 de noviembre","etiqueta":"NOTICIAS DE PUNILLA","intro_seg":1.9,"outro_seg":2.5,
+"escenas":[
+ {"tipo":"intro","voz":"Esto es La Hora Cumbre."},
+ {"tag":"PUNILLA","titular":"Se va noviembre con calorón en Carlos Paz y las sierras","datos":["Sábado: máxima de 32°","Domingo: 35°","Lunes: 37° y posibles tormentas"],"fuente":"Fuente: Carlos Paz Vivo / Infoclima",
+  "voz":"Se va noviembre con calor fuerte en Carlos Paz y en todo el valle de Punilla. Según el pronóstico de Infoclima que publicó Carlos Paz Vivo, este sábado va a estar a pleno sol, sin chances de lluvia, con una mínima de veinte grados y una máxima de treinta y dos. El domingo sube un poco más: mínima de veintiuno, máxima de treinta y cinco, con más nubes y un veinte por ciento de probabilidad de lluvia. Y el lunes treinta llega el pico, con hasta treinta y siete grados, en una jornada muy calurosa e inestable, con alrededor de treinta por ciento de chances de tormentas hacia la tarde. Por ahora no hay alertas oficiales. Las recomendaciones de siempre: tomar mucha agua, evitar el sol fuerte del mediodía, cuidar a los chicos, a los mayores y a las mascotas, y no hacer fuego en las sierras. Fuente: Carlos Paz Vivo."},
+ {"tipo":"outro","voz":"Seguinos para más noticias de Punilla."}
+]}
