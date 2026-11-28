@@ -27,7 +27,7 @@ Revisar primero la web; si no hay notas del día, mirar sus perfiles públicos d
 
 ## Herramientas (`herramientas/`)
 Instalar una vez por sesión: `pip install --break-system-packages piper-tts numpy scipy pillow` (google-chrome y ffmpeg ya están). La voz se descarga sola la primera vez.
-- Placa IG 1080x1350: `python3 herramientas/placa.py placa.json salida.jpg` (formato en el encabezado del script).
+- Placa IG 1080x1350: `python3 herramientas/placa.py placa.json salida.jpg` (formato en el encabezado del script). Si el dueño manda una foto para una noticia (en el chat de la tanda, en la aprobación o antes), usarla con el campo `"foto"`: va arriba y el titular se monta encima. Usar solo fotos que mande él; nunca fotos bajadas de otros medios o redes.
 - Video: `python3 herramientas/producir.py guion.json salida_base --formatos horizontal,vertical` → `salida_base_horizontal.mp4` (YouTube) y `salida_base_vertical.mp4` (Reels, TikTok, Shorts). Ejemplos: `ejemplo_resumen.json` (resumen 21 h, ~3 min) y `ejemplo_short.json` (short de una noticia).
 - Guion: escena `intro`, escenas de noticia (`tag`, `titular`, `datos` 2–4 chips cortos, `fuente`, `voz`, opcional `opinion` + `voz_op`) y `outro`. Escribir números en palabras en `voz` ("cuarenta y tres"). Short de ~60 s: intro_seg 1.9, outro_seg 2.5, `voz` de 130–150 palabras. Resumen 21 h: 8–12 noticias, 3 min o más.
 - Revisar siempre 2–3 cuadros del video con ffmpeg antes de subir.
