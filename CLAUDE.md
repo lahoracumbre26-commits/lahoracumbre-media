@@ -1,0 +1,35 @@
+# La Hora Cumbre — instrucciones de producción
+
+Medio digital de noticias de La Cumbre y el valle de Punilla (Córdoba). Dueño: Damián Lepore.
+Este repo es el hosting público de los archivos que se publican y guarda las herramientas de producción.
+
+## Cuentas (conector Windsor.ai for Social Media)
+- Instagram @lahoracumbre — connector `instagram`, account `17841455880232411`
+- TikTok "La hora Cumbre | Noticias" — connector `tiktok_organic`, account `_0001t0vG-sECQuyeeO_fTiqRdMU_xCw8Jas`
+- YouTube "La Hora Cumbre" — connector `youtube`, account `130384`
+- Links públicos: `https://lahoracumbre26-commits.github.io/lahoracumbre-media/<ruta>` (GitHub Pages tarda 1–2 min en publicar después del push).
+
+## Identidad de marca
+Rosa #FF2E7E, blanco y negro; fondo rosa con rayos y montañas negras; logo sticker (`herramientas/logo.png`, grande en `logo_grande.png`); tipografías Archivo Black + Poppins Bold. Las herramientas ya aplican todo esto.
+
+## Línea editorial (pedida por el dueño)
+- Los HECHOS van exactos y con fuente: nunca inventar ni deformar hechos, cifras, votos o citas. Cada noticia sale de al menos una fuente verificada en la web el mismo día. Reescribir con palabras propias (no copiar párrafos de otros medios), sin fotos ni videos de terceros.
+- La POSTURA va solo en la franja "La mirada de La Hora Cumbre" (campos `opinion` / `voz_op`), presentada como opinión del medio: apoyo a las medidas del Gobierno nacional; crítica a la gestión del Gobierno de Córdoba y a intendentes o medidas progresistas que no se alinean con el liberalismo. Críticas a políticas y gestiones, nunca ataques personales ni acusaciones sin fuente.
+- No todas las noticias necesitan opinión (policiales, agenda, cultura van sin).
+
+## Fuentes para revisar
+El Diario de Carlos Paz, Carlos Paz Vivo, CDM Noticias, El Doce, La Voz, Cadena 3, Hoy Día Córdoba, prensa.cba.gov.ar, municipalidades de Punilla, La Nación, Infobae, NA, TN. Priorizar La Cumbre y Punilla, después Córdoba y Nación.
+
+## Herramientas (`herramientas/`)
+Instalar una vez por sesión: `pip install --break-system-packages piper-tts numpy scipy pillow` (google-chrome y ffmpeg ya están). La voz se descarga sola la primera vez.
+- Placa IG 1080x1350: `python3 herramientas/placa.py placa.json salida.jpg` (formato en el encabezado del script).
+- Video: `python3 herramientas/producir.py guion.json salida_base --formatos horizontal,vertical` → `salida_base_horizontal.mp4` (YouTube) y `salida_base_vertical.mp4` (Reels, TikTok, Shorts). Ejemplos: `ejemplo_resumen.json` (resumen 21 h, ~3 min) y `ejemplo_short.json` (short de una noticia).
+- Guion: escena `intro`, escenas de noticia (`tag`, `titular`, `datos` 2–4 chips cortos, `fuente`, `voz`, opcional `opinion` + `voz_op`) y `outro`. Escribir números en palabras en `voz` ("cuarenta y tres"). Short de ~60 s: intro_seg 1.9, outro_seg 2.5, `voz` de 130–150 palabras. Resumen 21 h: 8–12 noticias, 3 min o más.
+- Revisar siempre 2–3 cuadros del video con ffmpeg antes de subir.
+
+## Flujo de publicación
+1. Subir los archivos a `AAAA-MM-DD/` en este repo (commit + push), esperar ~90 s.
+2. Pedirle aprobación al dueño mostrando la lista de piezas, textos y videos. NO publicar sin su "dale" en esa sesión.
+3. Publicar: IG placa `create_image_post` (JPEG), IG reel `create_video_post`; YouTube `upload_video` (Shorts: video vertical + "#Shorts" en el título, categoría 25, made_for_kids false, public); TikTok `create_video_post`. Si un conector falla (TikTok sin permiso de publicación o dominio no verificado, límite de YouTube), mandarle el archivo para subir a mano y avisar.
+4. Registrar lo publicado en `publicados.json` (fecha, titular, plataformas) para no repetir noticias.
+5. Limpieza: borrar carpetas de fecha con más de 7 días que ya estén publicadas.

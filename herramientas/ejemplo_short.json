@@ -1,0 +1,7 @@
+{"fecha":"viernes 27 de noviembre","fecha_corta":"Viernes 27 de noviembre","etiqueta":"NOTICIAS DE PUNILLA","intro_seg":1.9,"outro_seg":2.5,
+"escenas":[
+ {"tipo":"intro","voz":"Esto es La Hora Cumbre."},
+ {"tag":"PUNILLA","titular":"Golpe al narcotráfico en La Falda: ya son cinco los detenidos","datos":["Operativo de la FPA","Barrio Villa Caprichosa","Fiscalía de Narcotráfico de Cosquín"],"fuente":"Fuente: El Diario de Carlos Paz",
+  "voz":"Golpe al narcotráfico en La Falda. La Fuerza Policial Antinarcotráfico detuvo a una mujer de treinta y dos años en barrio Villa Caprichosa. Con ella ya son cinco los detenidos de una banda que operaba en la ciudad. La causa la lleva la Fiscalía de Lucha contra el Narcotráfico de Cosquín."},
+ {"tipo":"outro","voz":"Seguinos para más noticias de Punilla."}
+]}
