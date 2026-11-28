@@ -20,6 +20,11 @@ Rosa #FF2E7E, blanco y negro; fondo rosa con rayos y montañas negras; logo stic
 ## Fuentes para revisar
 El Diario de Carlos Paz, Carlos Paz Vivo, CDM Noticias, El Doce, La Voz, Cadena 3, Hoy Día Córdoba, prensa.cba.gov.ar, municipalidades de Punilla, La Nación, Infobae, NA, TN. Priorizar La Cumbre y Punilla, después Córdoba y Nación.
 
+Fuentes locales de La Cumbre pedidas por el dueño (usar solo sus noticias RELEVANTES: hechos con impacto para la comunidad, no saludos, publicidad ni agenda menor):
+- **Canal 11 La Cumbre** (TV local; otros medios como El Doce usan sus imágenes con el crédito "Canal 11 La Cumbre").
+- **Jota FM** ("el sonido de las sierras de Córdoba", radio online de la zona).
+Ninguna de las dos tiene un sitio de noticias fácil de encontrar. Buscarlas con WebSearch ("Canal 11 La Cumbre", "Jota FM La Cumbre") y, si no aparece link, revisar sus perfiles públicos de Instagram (WebFetch o el navegador, si la sesión tiene uno). Si Instagram pide iniciar sesión, no insistir y seguir con las otras fuentes. Lo que salga de estas cuentas se reescribe con palabras propias, se cita como "Fuente: Canal 11 La Cumbre" / "Fuente: Jota FM", se confirma con otra fuente cuando sea posible y nunca se usan sus fotos ni videos.
+
 ## Herramientas (`herramientas/`)
 Instalar una vez por sesión: `pip install --break-system-packages piper-tts numpy scipy pillow` (google-chrome y ffmpeg ya están). La voz se descarga sola la primera vez.
 - Placa IG 1080x1350: `python3 herramientas/placa.py placa.json salida.jpg` (formato en el encabezado del script).
