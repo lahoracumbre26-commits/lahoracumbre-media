@@ -1,0 +1,31 @@
+{
+ "fecha": "sábado 28 de noviembre",
+ "fecha_corta": "Sábado 28 de noviembre",
+ "etiqueta": "NOTICIAS DE PUNILLA",
+ "intro_seg": 0.3,
+ "outro_seg": 2.5,
+ "escenas": [
+  {
+   "tipo": "intro",
+   "gancho": "El cielo de Punilla, [premiado]",
+   "voz": "El cielo de Punilla ganó un premio internacional que ningún proyecto argentino había ganado."
+  },
+  {
+   "tag": "PUNILLA",
+   "titular": "La Ruta de las Estrellas de Punilla ganó el Premio Internacional Starlight",
+   "datos": [
+    "Categoría Astroturismo",
+    "120 km de Bosque Alegre a Charbonier",
+    "Incluye La Cumbre",
+    "Primera vez para Argentina"
+   ],
+   "fuente": "Fuente: Comercio y Justicia / Carlos Paz Vivo",
+   "voz": "La Ruta de las Estrellas del valle de Punilla ganó el Premio Internacional Starlight dos mil veintiséis en la categoría Astroturismo. Lo otorga la Fundación Starlight y se entregó a principios de noviembre en Cellers, en Lleida, España. Según la Comunidad Regional Punilla, que impulsa el proyecto, es la primera vez que Argentina recibe esta distinción. La ruta es un corredor de ciento veinte kilómetros que va desde el observatorio de Bosque Alegre hasta Charbonier. En el camino suma Carlos Paz, Valle Hermoso, La Falda y Villa Giardino, y en La Cumbre propone senderismo nocturno. En Capilla del Monte está el refugio Puesto Pavón, el primer refugio Starlight certificado del país. Para La Cumbre y todo el valle es una carta más para atraer turismo de cielos oscuros este verano.",
+   "tema": "cultura"
+  },
+  {
+   "tipo": "outro",
+   "voz": "Seguinos para enterarte primero de lo que pasa en La Cumbre."
+  }
+ ]
+}
