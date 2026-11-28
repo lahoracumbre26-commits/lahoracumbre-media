@@ -1,0 +1,130 @@
+{
+ "fecha": "sábado 28 de noviembre",
+ "fecha_corta": "Sábado 28 de noviembre",
+ "etiqueta": "RESUMEN DEL DÍA",
+ "intro_seg": 0.3,
+ "outro_seg": 4.0,
+ "escenas": [
+  {
+   "tipo": "intro",
+   "gancho": "Cielo premiado y tasas que [suben]",
+   "voz": "Punilla tiene el cielo premiado y La Falda quiere subir las tasas: este es el resumen del sábado veintiocho de noviembre."
+  },
+  {
+   "tag": "LA CUMBRE",
+   "tema": "clima",
+   "titular": "Finde templado en La Cumbre: 26° hoy y 28° el domingo",
+   "datos": [
+    "Sábado: 26° / 14°",
+    "Domingo: 28° / 15°",
+    "Viento norte",
+    "Sin alertas del SMN"
+   ],
+   "fuente": "Fuente: The Weather Channel / SMN",
+   "voz": "Arrancamos por el tiempo en La Cumbre. Hoy la máxima llegó a veintiséis grados, con una mínima de catorce y viento del norte. El domingo sube un poco más: máxima de veintiocho y mínima de quince, mayormente soleado y con apenas catorce por ciento de chances de lluvia. Las noches siguen frescas, así que llevá un abrigo liviano si salís tarde. El Servicio Meteorológico Nacional no tiene alertas vigentes para Córdoba."
+  },
+  {
+   "tag": "LA CUMBRE",
+   "tema": "lacumbre",
+   "titular": "La Cumbre lanzó la temporada: “Vení a vivir el cielo”",
+   "datos": [
+    "Presentación en el Aeroclub",
+    "Parapente y vuelo libre",
+    "Astroturismo y actividades gratis"
+   ],
+   "fuente": "Fuente: La Estafeta Online",
+   "voz": "La Cumbre ya lanzó su temporada de verano. La presentación fue en el Aeroclub, con el lema Vení a vivir el cielo de La Cumbre. La apuesta es el paracaidismo, el parapente, el vuelo libre y el astroturismo. Estuvieron el presidente de la Agencia Córdoba Turismo, Darío Capitani, el intendente Pablo Alicio y la secretaria de Turismo, Paola Olmos. La agenda suma ciclismo, senderismo, propuestas en la Sala Caraffa y actividades gratuitas."
+  },
+  {
+   "tag": "PUNILLA",
+   "tema": "cultura",
+   "titular": "La Ruta de las Estrellas de Punilla ganó el Premio Starlight",
+   "datos": [
+    "Categoría Astroturismo",
+    "120 km de Bosque Alegre a Charbonier",
+    "Incluye La Cumbre"
+   ],
+   "fuente": "Fuente: Comercio y Justicia / Carlos Paz Vivo",
+   "voz": "Y hablando de cielo: la Ruta de las Estrellas del valle de Punilla ganó el Premio Internacional Starlight dos mil veintiséis, en la categoría Astroturismo. Según la Comunidad Regional Punilla, es la primera vez que Argentina recibe esta distinción. Es un corredor de ciento veinte kilómetros, desde Bosque Alegre hasta Charbonier, y en La Cumbre propone senderismo nocturno."
+  },
+  {
+   "tag": "LA CUMBRE",
+   "tema": "lacumbre",
+   "titular": "Alumnas del Lourdes arman un proyecto de bienestar animal",
+   "datos": [
+    "5 alumnas de 4° año",
+    "Ayuda a la Fundación Kuumba",
+    "Aporte municipal por decreto"
+   ],
+   "fuente": "Fuente: La Jornada Web",
+   "voz": "También en La Cumbre, cinco alumnas de cuarto año del Instituto Nuestra Señora de Lourdes armaron un proyecto de bienestar animal para colaborar con la Fundación Kuumba, que rescata perros y gatos y les busca familia. La idea también es promover la adopción responsable. La Municipalidad les entregó un aporte económico por decreto."
+  },
+  {
+   "tag": "PUNILLA",
+   "tema": "economia",
+   "titular": "La Falda presentó su Presupuesto 2027 con suba de tasas",
+   "datos": [
+    "Propiedad y Comercio: +15%",
+    "Coparticipación: −45% este mes",
+    "El Concejo vota el lunes 30"
+   ],
+   "fuente": "Fuente: La Estafeta Online",
+   "voz": "En La Falda, el intendente Javier Dieminger presentó el proyecto de Presupuesto dos mil veintisiete. Prevé subas del quince por ciento en la Tasa a la Propiedad y en la de Comercio, con una bonificación para alojamientos turísticos sin deuda. Dieminger advirtió que la coparticipación cayó un cuarenta y cinco por ciento este mes. El Concejo lo vota este lunes treinta.",
+   "opinion": "Antes de cobrarle más al vecino, el municipio tiene que mostrar dónde ajusta su propio gasto.",
+   "voz_op": "Nuestra mirada: cuando cae la recaudación, la primera respuesta no debería ser cobrarle más al vecino. Antes de subir tasas, el municipio tiene que mostrar dónde ajusta su propio gasto."
+  },
+  {
+   "tag": "PUNILLA",
+   "tema": "politica",
+   "titular": "El Concejo de La Falda rechazó el balance 2025",
+   "datos": [
+    "7 votos a 1",
+    "Faltan conciliaciones por $4.800 M",
+    "Receso hasta 2027"
+   ],
+   "fuente": "Fuente: La Estafeta Online",
+   "voz": "Y en la misma ciudad, el Concejo Deliberante rechazó el balance dos mil veinticinco de la Municipalidad, por siete votos a uno. Según el contador Edgardo Garay, faltan conciliaciones bancarias por unos cuatro mil ochocientos millones de pesos, y las observaciones hechas al Ejecutivo no fueron subsanadas."
+  },
+  {
+   "tag": "PUNILLA",
+   "tema": "cultura",
+   "titular": "Liberaron 69 animales recuperados en el Tatú Carreta",
+   "datos": [
+    "Rehabilitados en Casa Grande",
+    "Liberados en Ansenuza",
+    "Zorros, carpinchos, flamencos"
+   ],
+   "fuente": "Fuente: La Estafeta Online",
+   "voz": "Sesenta y nueve animales silvestres volvieron a la naturaleza después de recuperarse en la reserva Tatú Carreta, en Casa Grande. La Policía Ambiental los liberó en la región de Ansenuza. Habían sido rescatados en distintos puntos de la provincia. Había zorros, carpinchos, gatos del monte, lechuzas y flamencos, y la mayoría venía de casos de tenencia ilegal. Recordá: la fauna silvestre no es mascota."
+  },
+  {
+   "tag": "PUNILLA",
+   "tema": "luto",
+   "titular": "Murió Juan Carlos Ottobre, exintendente de La Falda",
+   "datos": [
+    "Tenía 93 años",
+    "Intendente de 1999 a 2003",
+    "Fue concejal y bombero voluntario"
+   ],
+   "fuente": "Fuente: La Estafeta Online",
+   "voz": "La Falda despidió hoy a Juan Carlos Ottobre, que murió a los noventa y tres años. Fue intendente entre mil novecientos noventa y nueve y dos mil tres, le tocó gobernar en plena crisis de dos mil uno, y también fue concejal e integrante de los Bomberos Voluntarios. Acompañamos a su familia."
+  },
+  {
+   "tag": "AGENDA DEL VALLE",
+   "tema": "cultura",
+   "titular": "Lo que viene en Punilla",
+   "datos": [
+    "Lun 30: Noche de los Teatros",
+    "7 funciones, a la gorra",
+    "Villa Giardino y Capilla del Monte",
+    "Lun 30: La Falda vota el Presupuesto"
+   ],
+   "fuente": "Fuente: La Estafeta Online",
+   "voz": "Y en la agenda del valle: este lunes treinta llega la décima Noche de los Teatros, con siete funciones en Santa María de Punilla, Cosquín, Capilla del Monte y Villa Giardino, con entrada libre y a la gorra. La grilla completa está en el sitio de Córdoba Cultura. Y ese mismo lunes, el Concejo de La Falda trata el Presupuesto dos mil veintisiete."
+  },
+  {
+   "tipo": "outro",
+   "voz": "Hasta acá el resumen de hoy. Mañana seguimos contándote lo que pasa en La Cumbre y en todo Punilla. Seguinos en Instagram y TikTok como La Hora Cumbre, y suscribite al canal. Buenas noches."
+  }
+ ]
+}
