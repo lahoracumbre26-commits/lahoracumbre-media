@@ -1,0 +1,30 @@
+{
+ "fecha": "sábado 28 de noviembre",
+ "fecha_corta": "Sábado 28 de noviembre",
+ "etiqueta": "NOTICIAS DE CÓRDOBA",
+ "intro_seg": 1.9,
+ "outro_seg": 2.5,
+ "escenas": [
+  {
+   "tipo": "intro",
+   "voz": "Esto es La Hora Cumbre."
+  },
+  {
+   "tag": "CÓRDOBA",
+   "titular": "Chau Sellos para comprar maquinaria cordobesa",
+   "datos": [
+    "Anuncio en Bell Ville",
+    "Bancor: $85.000 M en créditos",
+    "Sin fecha de vigencia aún"
+   ],
+   "fuente": "Fuente: Prensa Gobierno de Córdoba",
+   "voz": "Córdoba elimina el impuesto de Sellos para quien compre maquinaria fabricada en la provincia. Lo anunció el gobernador Martín Llaryora en Bell Ville, en un encuentro con la Comisión de Enlace de Entidades Agropecuarias y fabricantes de maquinaria agrícola. Según la Provincia, quienes compren bienes industriales hechos en Córdoba quedan exentos de Sellos. El objetivo es empujar la demanda de productos locales y sostener el empleo privado. El Gobierno provincial también informó que el Bancor canalizó ochenta y cinco mil millones de pesos en créditos para el sector. En el mismo encuentro, la Provincia dijo que el seguro multirriesgo agropecuario cubrió quinientas mil hectáreas en la campaña anterior y que la meta para esta campaña es llegar al millón. Todavía no se informó desde cuándo rige la medida.",
+   "opinion": "Bienvenida la baja, pero es parcial: que baje para todos.",
+   "voz_op": "La mirada de La Hora Cumbre: bienvenida cualquier baja de impuestos, pero es parcial. Si sacar Sellos ayuda a la industria, ¿por qué no bajarlo para todos los cordobeses?"
+  },
+  {
+   "tipo": "outro",
+   "voz": "Seguinos para más noticias de Córdoba."
+  }
+ ]
+}
