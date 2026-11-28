@@ -30,6 +30,6 @@ Instalar una vez por sesión: `pip install --break-system-packages piper-tts num
 ## Flujo de publicación
 1. Subir los archivos a `AAAA-MM-DD/` en este repo (commit + push), esperar ~90 s.
 2. Pedirle aprobación al dueño mostrando la lista de piezas, textos y videos. NO publicar sin su "dale" en esa sesión.
-3. Publicar: IG placa `create_image_post` (JPEG), IG reel `create_video_post`; YouTube `upload_video` (Shorts: video vertical + "#Shorts" en el título, categoría 25, made_for_kids false, public); TikTok `create_video_post`. Si un conector falla (TikTok sin permiso de publicación o dominio no verificado, límite de YouTube), mandarle el archivo para subir a mano y avisar.
+3. Publicar: IG placa `create_image_post` (JPEG), IG reel `create_video_post`; YouTube `upload_video` (Shorts: video vertical + "#Shorts" en el título, categoría 25, made_for_kids false, public); TikTok: el conector rechaza los links de GitHub (dominio no verificado para la app de Windsor), así que NO intentar publicar en TikTok: mandarle siempre el video vertical con SendUserFile junto con el texto para que lo suba a mano. Si YouTube falla por límite de subidas, mandarle el archivo para subir a mano y avisar.
 4. Registrar lo publicado en `publicados.json` (fecha, titular, plataformas) para no repetir noticias.
 5. Limpieza: borrar carpetas de fecha con más de 7 días que ya estén publicadas.
