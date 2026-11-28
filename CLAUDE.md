@@ -5,7 +5,7 @@ Este repo es el hosting público de los archivos que se publican y guarda las he
 
 ## Cuentas (conector Windsor.ai for Social Media)
 - Instagram @lahoracumbre — connector `instagram`, account `17841455880232411`
-- TikTok "La hora Cumbre | Noticias" — connector `tiktok_organic`, account `_0001t0vG-sECQuyeeO_fTiqRdMU_xCw8Jas`
+- TikTok @.lahoracumbre — se publica por el conector **Buffer** (organización "My organization" `6b0a47bc43223ca0e296da41`, canal TikTok `6b0a480e8541f09ecbcce1f1`). No usar Windsor para TikTok: rechaza los links de GitHub.
 - YouTube "La Hora Cumbre" — connector `youtube`, account `130384`
 - Links públicos: `https://lahoracumbre26-commits.github.io/lahoracumbre-media/<ruta>` (GitHub Pages tarda 1–2 min en publicar después del push).
 
@@ -30,6 +30,6 @@ Instalar una vez por sesión: `pip install --break-system-packages piper-tts num
 ## Flujo de publicación
 1. Subir los archivos a `AAAA-MM-DD/` en este repo (commit + push), esperar ~90 s.
 2. Pedirle aprobación al dueño mostrando la lista de piezas, textos y videos. NO publicar sin su "dale" en esa sesión.
-3. Publicar: IG placa `create_image_post` (JPEG), IG reel `create_video_post`; YouTube `upload_video` (Shorts: video vertical + "#Shorts" en el título, categoría 25, made_for_kids false, public); TikTok: el conector rechaza los links de GitHub (dominio no verificado para la app de Windsor), así que NO intentar publicar en TikTok: mandarle siempre el video vertical con SendUserFile junto con el texto para que lo suba a mano. Si YouTube falla por límite de subidas, mandarle el archivo para subir a mano y avisar.
+3. Publicar: IG placa `create_image_post` (JPEG), IG reel `create_video_post`; YouTube `upload_video` (Shorts: video vertical + "#Shorts" en el título, categoría 25, made_for_kids false, public); TikTok por Buffer: `create_post` con channelId del canal TikTok, schedulingType "automatic", mode "shareNow" (o "customScheduled" con dueAt en -03:00), el copy en `text`, el video vertical en assets [{video:{url, metadata:{thumbnailOffset:2000}}}] y metadata.tiktok.isAiGenerated true. Verificar con get_post que pase a status "sent" (tarda 1–2 min). Si falla, mandarle el video con SendUserFile para subir a mano. Si YouTube falla por límite de subidas, mandarle el archivo para subir a mano y avisar.
 4. Registrar lo publicado en `publicados.json` (fecha, titular, plataformas) para no repetir noticias.
 5. Limpieza: borrar carpetas de fecha con más de 7 días que ya estén publicadas.
