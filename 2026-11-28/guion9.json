@@ -1,0 +1,7 @@
+{"fecha":"sábado 28 de noviembre","fecha_corta":"Sábado 28 de noviembre","etiqueta":"CLIMA EN LA CUMBRE","intro_seg":0.3,"outro_seg":2.5,
+"escenas":[
+ {"tipo":"intro","gancho":"Veintiocho grados el domingo en [La Cumbre]","voz":"Veintiocho grados el domingo en La Cumbre: así viene el finde."},
+ {"tag":"LA CUMBRE","titular":"Finde templado en La Cumbre: 26° hoy y 28° el domingo","datos":["Sábado: 26° / 14°","Domingo: 28° / 15°","Viento norte","Lluvia: 9% y 14%"],"fuente":"Fuente: The Weather Channel / SMN","tema":"clima",
+  "voz":"Así viene el fin de semana en La Cumbre. Este sábado la máxima llega a veintiséis grados y la mínima baja a catorce, con cielo parcialmente nublado y viento del norte de diez a quince kilómetros por hora. La chance de lluvia es baja: nueve por ciento. El domingo sube un poco más, con máxima de veintiocho y mínima de quince, mayormente soleado, viento norte de quince a veinticinco kilómetros por hora y apenas catorce por ciento de probabilidad de lluvia. Las noches siguen frescas, así que si salís tarde, llevá un abrigo liviano. Para este sábado, el Servicio Meteorológico Nacional no tiene alertas vigentes para la provincia de Córdoba. Buen fin de semana para salir a las sierras, con protector solar y agua a mano. Fuente: The Weather Channel y Servicio Meteorológico Nacional."},
+ {"tipo":"outro","voz":"Seguinos para saber primero el clima en La Cumbre."}
+]}
