@@ -1,0 +1,18 @@
+{
+ "fecha": "sábado 28 de noviembre",
+ "fecha_corta": "Sábado 28 de noviembre",
+ "etiqueta": "NOTICIAS DE LA CUMBRE",
+ "intro_seg": 0.3,
+ "outro_seg": 2.5,
+ "escenas": [
+  {"tipo": "intro", "gancho": "La temporada se lanzó [sin vecinos]", "voz": "Vecinos de La Cumbre: la temporada de verano se lanzó sin ustedes."},
+  {"tag": "LA CUMBRE", "tema": "lacumbre",
+   "titular": "La Cumbre lanzó la temporada sin convocar a los vecinos",
+   "datos": ["Viernes 27 en el Aeroclub", "Funcionarios, privados e invitados", "Sin convocatoria abierta"],
+   "fuente": "Fuente: La Estafeta Online / La Hora Cumbre",
+   "voz": "La Cumbre presentó su temporada de verano este viernes en el Aeroclub, con el lema Vení a vivir el cielo de La Cumbre. Estuvieron el presidente de la Agencia Córdoba Turismo, Darío Capitani, el intendente Pablo Alicio, la secretaria de Turismo, Paola Olmos, y el sector privado, y hubo un recorrido para invitados, el Fam press La Cumbre. Lo que no hubo fue una convocatoria abierta: según pudo constatar La Hora Cumbre, el lanzamiento no se anunció a la comunidad antes de hacerse, y los vecinos se enteraron después, por las fotos.",
+   "opinion": "Una temporada que sostienen los vecinos y los comerciantes no se lanza a puertas cerradas.",
+   "voz_op": "La mirada de La Hora Cumbre: la temporada la sostienen los vecinos y los comerciantes de La Cumbre. Un lanzamiento hecho con recursos públicos no puede quedar entre funcionarios e invitados. La próxima, que la fiesta sea de todos."},
+  {"tipo": "outro", "voz": "Seguinos para enterarte primero de lo que pasa en La Cumbre."}
+ ]
+}
