@@ -1,0 +1,11 @@
+@font-face{font-family:IN;src:url($fonts/inter-600.woff2);font-weight:600}
+@font-face{font-family:IN;src:url($fonts/inter-800.woff2);font-weight:800}
+@font-face{font-family:IN;src:url($fonts/inter-900.woff2);font-weight:900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;background:#2A2422;overflow:hidden;position:relative;font-family:IN,-apple-system,"Segoe UI",sans-serif;color:#F0A58C}
+.holo{position:absolute;filter:url(#warp) blur(5px) saturate(1.05) brightness(.8)}
+.holo .a{position:absolute;inset:0;background:conic-gradient(from 210deg at 45% 55%,#ff4d2e,#ff9f43,#ffe66d,#2ec4b6,#3a86ff,#8338ec,#ff006e,#ff4d2e)}
+.holo .b{position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(20,14,12,.92) 0 90px,rgba(20,14,12,.0) 150px 190px,rgba(255,255,255,.35) 205px 215px,rgba(20,14,12,.0) 230px 260px,rgba(20,14,12,.92) 330px 420px)}
+.tit{position:absolute;left:0;right:0;text-align:center;font-weight:900;font-size:76px;letter-spacing:-.03em}
+.foot{position:absolute;left:96px;right:96px;bottom:66px;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:30px;letter-spacing:.04em}
+b{font-weight:800;color:#FFD3C2}

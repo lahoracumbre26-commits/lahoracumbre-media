@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Mi Claude Wrapped</title><style>
+$base
+.fade{position:absolute;left:0;top:0;width:1080px;height:1300px;background:linear-gradient(180deg,rgba(42,36,34,.25) 0%,rgba(42,36,34,0) 30%,rgba(42,36,34,.2) 52%,#2A2422 74%)}
+.cover{position:absolute;left:170px;top:150px;width:740px;height:740px;background:#F0EEE6;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.cols{position:absolute;left:96px;right:60px;top:1010px;display:grid;grid-template-columns:520px 380px;column-gap:28px}
+.lab{font-weight:600;font-size:36px;margin-bottom:20px;white-space:nowrap;opacity:.95}
+.it{font-weight:800;font-size:58px;line-height:1.35;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.it span{display:inline-block;width:46px}
+.nums{position:absolute;left:96px;right:60px;top:1470px;display:grid;grid-template-columns:520px 380px;column-gap:28px}
+.big{font-weight:800;font-size:84px;letter-spacing:-.025em;margin-top:6px;white-space:nowrap}
+.sk{position:absolute;left:96px;right:60px;top:1712px;font-weight:600;font-size:25px;color:rgba(240,165,140,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="warp"><feTurbulence type="fractalNoise" baseFrequency="0.0022 0.006" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="420"/></filter></svg>
+<div class="holo" style="left:-200px;top:-150px;width:1480px;height:1250px"><div class="a"></div><div class="b"></div></div><div class="fade"></div>
+<div class="cover">$logo_grande</div>
+<div class="cols" style="top:$cols_top"><div><div class="lab">Top de usos</div>$usos</div><div><div class="lab">Horas con Claude</div>$horas</div></div>
+<div class="nums"><div><div class="lab">Mensajes enviados</div><div class="big" style="font-size:$fs_mensajes">$mensajes</div></div><div><div class="lab">Horas en total</div><div class="big" style="font-size:$fs_horas">$horas_total</div></div></div>
+$skills
+<div class="foot">$logo_pie<span>CLAUDE CODE · $anio</span></div>
+</body></html>
